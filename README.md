@@ -41,7 +41,7 @@ View the page:
 python3 -m http.server -d web
 ```
 
-Rebuild everything. The images and outlines (about 200 MB) download by themselves, with no account needed:
+Rebuild everything. The images and outlines download by themselves, with no account needed, and take about 400 MB on disk:
 
 ```bash
 uv sync
