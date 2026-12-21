@@ -1,0 +1,33 @@
+{
+  "test_area": "everest",
+  "test_years": [
+    2009,
+    2016
+  ],
+  "photo_only": {
+    "unet": {
+      "iou": 0.644808743169399,
+      "precision": 0.6686549358783179,
+      "recall": 0.9475908706677938
+    },
+    "water_rule": {
+      "iou": 0.1618366578848325,
+      "precision": 0.16451143928380135,
+      "recall": 0.9087066779374472
+    },
+    "water_rule_threshold": 0.4
+  },
+  "with_terrain": {
+    "unet": {
+      "iou": 0.7810545129579982,
+      "precision": 0.83508503726352,
+      "recall": 0.9234995773457312
+    },
+    "water_rule": {
+      "iou": 0.6818624269954575,
+      "precision": 0.7458740017746229,
+      "recall": 0.8882079459002535
+    },
+    "water_rule_threshold": 0.4
+  }
+}

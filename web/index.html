@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lake That Wasn't There</title>
+<meta name="description" content="A Himalayan lake tells its own story, measured from satellite images since 1989.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 7c4-4 9-3 14-1-1 6-10 8-14 1z' fill='%232458c5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <h1>The lake that wasn't there</h1>
+  <p class="lead">In 1963, a map of the glacier below Island Peak showed five small ponds and no lake. This is what satellites saw next, told by the lake, with every number measured from the pictures.</p>
+</header>
+
+<section id="story" class="story" aria-label="Imja lake year by year">
+  <div class="stage">
+    <figure>
+      <img id="photo" alt="">
+      <svg id="outline" aria-hidden="true"></svg>
+      <figcaption>Colours are shifted to show water: lakes are deep blue, snow and ice are turquoise, bare rock is brown and pink. North is up.</figcaption>
+    </figure>
+    <div class="voice">
+      <p id="year" class="year"></p>
+      <p id="area" class="area"></p>
+      <p id="words" class="words" aria-live="polite"></p>
+      <label class="scrub">Move through the years <input id="scrub" type="range"></label>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="wrap">
+    <h2 id="growth-title"></h2>
+    <p>Each dot is one year traced by the model. Grey marks along the bottom are years when fresh snow or lake ice hid the shoreline, so the lake was not measured.</p>
+    <div id="legend" class="legend"></div>
+    <div id="chart" class="chart"></div>
+    <p id="forecast"></p>
+    <details><summary>See the numbers as a table</summary><div id="table" class="scroll"></div></details>
+  </section>
+
+  <section class="wrap columns">
+    <div>
+      <h2>Can you trust the outline?</h2>
+      <div id="trust"></div>
+    </div>
+    <div>
+      <h2>What this does not tell you</h2>
+      <p>A bigger lake is not a prediction of a flood. That depends on the strength of the natural dam, how much water could escape, and what might fall in. This project measures surface area only.</p>
+      <p>One pixel is 30 metres wide, so small year-to-year wobbles are measurement noise. The forecast only extends the curve so far. It knows nothing about the shape of the ground or the glacier, so the real lake could slow down or stop.</p>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <h2>Sources</h2>
+    <p>Images: Landsat, courtesy of the U.S. Geological Survey, through Microsoft Planetary Computer. Lake outlines: <a href="https://doi.org/10.5281/zenodo.4275164">Hi-MAG</a> and <a href="https://zenodo.org/records/19370146">Glacial Lake Observatory</a>, both CC BY 4.0. History: <a href="https://science.nasa.gov/earth/earth-observatory/imja-tsho-nepal-46405/">NASA Earth Observatory</a>, <a href="https://tc.copernicus.org/articles/8/1661/2014/tc-8-1661-2014.pdf">a 2014 study of the lake</a> and <a href="https://dialogue.earth/en/climate/photo-story-draining-nepals-dangerous-glacier-lake/">reporting on the 2016 drainage</a>.</p>
+    <p><a href="https://github.com/AakritiGuragain/imja-lake">Code and method</a></p>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
