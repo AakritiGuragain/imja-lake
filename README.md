@@ -2,6 +2,8 @@
 
 A 1963 map of the glacier below Island Peak, near Everest, shows five small ponds and no lake. Today Imja lake covers about 250 football pitches. This project traces it in free satellite images from 1989 to 2026 and lets the lake tell the story itself.
 
+**[See the lake grow year by year →](https://aakritiguragain.github.io/imja-lake/)**
+
 | 1992 | 2024 |
 |---|---|
 | ![Imja lake in 1992](web/images/1992.jpg) | ![Imja lake in 2024](web/images/2024.jpg) |
